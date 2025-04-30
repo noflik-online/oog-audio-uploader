@@ -1,0 +1,28 @@
+{
+  "name": "oog-audio-uploader",
+  "version": "1.0.0",
+  "description": "Uploads audio files to AWS S3",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://bitbucket.org/noflikonline/oog-audio-uploader.git"
+  },
+  "author": "noflik.online",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://bitbucket.org/noflikonline/oog-audio-uploader/issues"
+  },
+  "homepage": "https://bitbucket.org/noflikonline/oog-audio-uploader#readme",
+  "dependencies": {
+    "aws-sdk": "^2.1692.0",
+    "dotenv": "^16.5.0",
+    "fs-extra": "^11.3.0",
+    "music-metadata": "^11.2.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}

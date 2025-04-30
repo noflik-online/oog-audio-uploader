@@ -1,0 +1,16 @@
+{
+  "directories": {
+    "scan": "files",
+    "temp": "processing",
+    "completed": "completed",
+    "failed": "failed"
+  },
+  "aws": {
+    "bucket": "your bucket name",
+    "region": "eu-west-3",
+    "credentials": {
+      "accessKeyId": "your-access-key",
+      "secretAccessKey": "your-secret-key"
+    }
+  }
+}
