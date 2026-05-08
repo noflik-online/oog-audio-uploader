@@ -24,12 +24,12 @@ export class S3Service {
     }
   }
 
-  async uploadFile(filePath, fileName, metadata = {}) {
+  async uploadFile(filePath, fileName, metadata = {}, prefix = "") {
     const upload = new Upload({
       client: this.client,
       params: {
         Bucket: this.bucketName,
-        Key: fileName,
+        Key: prefix + fileName,
         Body: createReadStream(filePath),
         Tagging: metadata.duration
           ? `duration=${metadata.duration}`

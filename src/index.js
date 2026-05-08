@@ -27,7 +27,7 @@ async function processFiles() {
       try {
         const tmpPath = await fileService.moveToTemp(file);
         const duration = await metadataService.getAudioDuration(tmpPath);
-        await s3Service.uploadFile(tmpPath, file, { duration });
+        await s3Service.uploadFile(tmpPath, file, { duration }, "new/");
         await fileService.moveToCompleted(tmpPath, file);
       } catch (error) {
         logger.error(`Error processing file ${file}:`, error);
